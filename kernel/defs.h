@@ -141,6 +141,20 @@ int             fetchstr(uint64, char*, int);
 int             fetchaddr(uint64, uint64*);
 void            syscall();
 
+// sysproc.c (Task 0: PRNG)
+void            randinit(void);
+void            lcg_srand(uint);
+uint            lcg_rand(void);
+
+// israeli.c (Task 1: Israeli Lock)
+void            israeliinit(void);
+void            setgid(int);
+int             getgid(void);
+int             israeli_create(int);
+int             israeli_acquire(int);
+int             israeli_release(int);
+int             israeli_destroy(int);
+
 // trap.c
 extern uint     ticks;
 void            trapinit(void);

@@ -28,6 +28,8 @@ main()
     iinit();         // inode table
     fileinit();      // file table
     virtio_disk_init(); // emulated hard disk
+    randinit();      // pseudo-random number generator
+    israeliinit();   // Israeli lock table
     userinit();      // first user process
     __sync_synchronize();
     started = 1;
