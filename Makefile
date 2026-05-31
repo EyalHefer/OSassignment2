@@ -29,7 +29,7 @@ OBJS = \
   $K/kernelvec.o \
   $K/plic.o \
   $K/virtio_disk.o \
-  $K/israeli.o
+  $K/israeli_lock.o
 
 # riscv64-unknown-elf- or riscv64-linux-gnu-
 # perhaps in /opt/riscv/bin
@@ -136,6 +136,8 @@ UPROGS=\
 	$U/_israeli_test\
 	$U/_test_task0\
 	$U/_test_task1\
+	$U/_test_israeli\
+	$U/_realy_race
 
 fs.img: mkfs/mkfs README $(UPROGS)
 	mkfs/mkfs fs.img README $(UPROGS)

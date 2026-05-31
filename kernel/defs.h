@@ -146,14 +146,18 @@ void            randinit(void);
 void            lcg_srand(uint);
 uint            lcg_rand(void);
 
-// israeli.c (Task 1: Israeli Lock)
-void            israeliinit(void);
-void            setgid(int);
-int             getgid(void);
+// israeli_lock.c
+void            israeli_lock_init(void);
 int             israeli_create(int);
 int             israeli_acquire(int);
 int             israeli_release(int);
 int             israeli_destroy(int);
+void            setgid(int);
+int             getgid(void);
+void            scores_init(void);
+int             get_score(int GID);
+int             increment_score(int GID);
+void            reset_scores(void);
 
 // trap.c
 extern uint     ticks;

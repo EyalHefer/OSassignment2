@@ -28,8 +28,9 @@ main()
     iinit();         // inode table
     fileinit();      // file table
     virtio_disk_init(); // emulated hard disk
-    randinit();      // pseudo-random number generator
-    israeliinit();   // Israeli lock table
+    randinit();           // Task 0 — PRNG
+    israeli_lock_init();  // Task 1 — Israeli Lock 
+    scores_init();        // Task 2 — Team Scores
     userinit();      // first user process
     __sync_synchronize();
     started = 1;

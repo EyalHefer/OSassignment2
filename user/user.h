@@ -30,6 +30,9 @@ int  israeli_create(int);
 int  israeli_acquire(int);
 int  israeli_release(int);
 int  israeli_destroy(int);
+int get_score(int GID);
+int increment_score(int GID);
+void reset_scores(void);
 
 // ulib.c
 int stat(const char*, struct stat*);

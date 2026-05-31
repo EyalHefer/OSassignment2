@@ -44,3 +44,6 @@ entry("israeli_create");
 entry("israeli_acquire");
 entry("israeli_release");
 entry("israeli_destroy");
+entry("get_score");
+entry("increment_score");
+entry("reset_scores");

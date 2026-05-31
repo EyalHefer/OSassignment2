@@ -187,3 +187,27 @@ sys_uptime(void)
   release(&tickslock);
   return xticks;
 }
+
+// --- Task 2: Team Scores ---
+uint64
+sys_get_score(void)
+{
+  int GID;
+  argint(0, &GID);
+  return get_score(GID);
+}
+
+uint64
+sys_increment_score(void)
+{
+  int GID;
+  argint(0, &GID);
+  return increment_score(GID);
+}
+
+uint64
+sys_reset_scores(void)
+{
+  reset_scores();
+  return 0;
+}
